@@ -15,8 +15,11 @@
         <link rel="next" href="../kubernetes/">
       
       
+        
+      
+      
       <link rel="icon" href="../../pictures/eso-round-logo.svg">
-      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.5.17">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -24,7 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.bcfcd587.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -43,7 +49,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -52,18 +58,24 @@
   
   
 
-<script id="__analytics">function __md_analytics(){function n(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],n("js",new Date),n("config","G-QP38TD8K7V"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){this.value&&n("event","search",{search_term:this.value})}),document$.subscribe(function(){var a=document.forms.feedback;if(void 0!==a)for(var e of a.querySelectorAll("[type=submit]"))e.addEventListener("click",function(e){e.preventDefault();var t=document.location.pathname,e=this.getAttribute("data-md-value");n("event","feedback",{page:t,data:e}),a.firstElementChild.disabled=!0;e=a.querySelector(".md-feedback__note [data-md-value='"+e+"']");e&&(e.hidden=!1)}),a.hidden=!1}),location$.subscribe(function(e){n("config","G-QP38TD8K7V",{page_path:e.pathname})})});var e=document.createElement("script");e.async=!0,e.src="https://www.googletagmanager.com/gtag/js?id=G-QP38TD8K7V",document.getElementById("__analytics").insertAdjacentElement("afterEnd",e)}</script>
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-QP38TD8K7V"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-QP38TD8K7V",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-QP38TD8K7V",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
   
     <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
   
 
     
     
-    
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -92,7 +104,7 @@
   </a>
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),outdated=__md_get("__outdated",sessionStorage);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../.."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -109,7 +121,7 @@
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -128,37 +140,65 @@
       </div>
     </div>
     
+      
+        <form class="md-header__option" data-md-component="palette">
+  
     
-      <script>var media,input,key,value,palette=__md_get("__palette");if(palette&&palette.color){"(prefers-color-scheme)"===palette.color.media&&(media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']"),palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent"));for([key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
       <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -169,13 +209,14 @@
     </div>
   </div>
 </div>
+      
     
     
       <div class="md-header__source">
         <a href="https://github.com/external-secrets/external-secrets" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     External Secrets Operator
@@ -201,11 +242,13 @@
   
   
   
+  
     
     
       <li class="md-tabs__item">
         <a href="../.." class="md-tabs__link">
           
+  
   
     
   
@@ -221,11 +264,13 @@
   
   
   
+  
     
     
       <li class="md-tabs__item">
         <a href="../../api/components/" class="md-tabs__link">
           
+  
   
     
   
@@ -241,11 +286,13 @@
   
   
   
+  
     
     
       <li class="md-tabs__item">
         <a href="../../guides/introduction/" class="md-tabs__link">
           
+  
   
     
   
@@ -260,6 +307,7 @@
         
   
   
+  
     
   
   
@@ -268,6 +316,7 @@
       <li class="md-tabs__item md-tabs__item--active">
         <a href="../aws-secrets-manager/" class="md-tabs__link">
           
+  
   
     
   
@@ -283,11 +332,13 @@
   
   
   
+  
     
     
       <li class="md-tabs__item">
         <a href="../../examples/gitops-using-fluxcd/" class="md-tabs__link">
           
+  
   
     
   
@@ -303,9 +354,11 @@
   
   
   
+  
     
     
       
+  
   
   
   
@@ -314,6 +367,7 @@
       <li class="md-tabs__item">
         <a href="../../contributing/devguide/" class="md-tabs__link">
           
+  
   
     
   
@@ -325,63 +379,6 @@
   
 
     
-  
-
-      
-        
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../spec/" class="md-tabs__link">
-          
-  
-    
-  
-  References
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../contributing-devguide.md" class="md-tabs__link">
-          
-  
-    
-  
-  Contributing
-
-        </a>
-      </li>
-    
-  
-
-      
-        
-  
-  
-  
-    <li class="md-tabs__item">
-      <a href="../../deprecation-policy.md" class="md-tabs__link">
-        
-  
-    
-  
-  Deprecation Policy
-
-      </a>
-    </li>
   
 
       
@@ -419,7 +416,7 @@
       <a href="https://github.com/external-secrets/external-secrets" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     External Secrets Operator
@@ -452,6 +449,11 @@
       
         
       
+        
+      
+        
+      
+    
     
     
       
@@ -467,14 +469,20 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
         
           
-          
           <div class="md-nav__link md-nav__container">
             <a href="../.." class="md-nav__link ">
               
   
+  
   <span class="md-ellipsis">
+    
+  
     Introduction
+  
+
+    
   </span>
+  
   
 
             </a>
@@ -489,7 +497,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_1">
             <span class="md-nav__icon md-icon"></span>
-            Introduction
+            
+  
+    Introduction
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -505,9 +517,72 @@
       <a href="../../introduction/overview/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Overview
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introduction/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introduction/prerequisites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prerequisites
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -526,9 +601,16 @@
       <a href="../../introduction/getting-started/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Getting started
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -547,9 +629,16 @@
       <a href="../../introduction/faq/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     FAQ
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -568,9 +657,16 @@
       <a href="../../introduction/stability-support/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Stability and Support
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -589,9 +685,16 @@
       <a href="../../introduction/deprecation-policy/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Deprecation Policy
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -624,6 +727,7 @@
       
         
       
+    
     
     
       
@@ -642,9 +746,16 @@
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     API
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -653,7 +764,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
-            API
+            
+  
+    API
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -667,9 +782,16 @@
       <a href="../../api/components/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Components
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -697,6 +819,9 @@
       
         
       
+        
+      
+    
     
     
       
@@ -715,9 +840,16 @@
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Core Resources
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -726,7 +858,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_2">
             <span class="md-nav__icon md-icon"></span>
-            Core Resources
+            
+  
+    Core Resources
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -740,9 +876,16 @@
       <a href="../../api/externalsecret/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     ExternalSecret
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -761,9 +904,16 @@
       <a href="../../api/secretstore/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     SecretStore
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -782,9 +932,16 @@
       <a href="../../api/clustersecretstore/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     ClusterSecretStore
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -803,9 +960,44 @@
       <a href="../../api/clusterexternalsecret/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     ClusterExternalSecret
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/clusterpushsecret/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ClusterPushSecret
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -824,9 +1016,16 @@
       <a href="../../api/pushsecret/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     PushSecret
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -870,6 +1069,23 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -885,14 +1101,20 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_3" >
         
           
-          
           <div class="md-nav__link md-nav__container">
             <a href="../../api/generator/" class="md-nav__link ">
               
   
+  
   <span class="md-ellipsis">
+    
+  
     Generators
+  
+
+    
   </span>
+  
   
 
             </a>
@@ -907,7 +1129,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_3">
             <span class="md-nav__icon md-icon"></span>
-            Generators
+            
+  
+    Generators
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -923,9 +1149,16 @@
       <a href="../../api/generator/acr/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Azure Container Registry
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -944,9 +1177,100 @@
       <a href="../../api/generator/ecr/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     AWS Elastic Container Registry
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/sts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS STS Session Token
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/cloudsmith/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cloudsmith
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/cluster/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cluster Generator
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -965,9 +1289,44 @@
       <a href="../../api/generator/gcr/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Google Container Registry
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/quay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quay
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -986,9 +1345,16 @@
       <a href="../../api/generator/vault/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Vault Dynamic Secret
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1007,9 +1373,16 @@
       <a href="../../api/generator/password/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Password
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1028,9 +1401,16 @@
       <a href="../../api/generator/fake/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Fake
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1049,9 +1429,128 @@
       <a href="../../api/generator/webhook/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Webhook
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/github/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Github
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/uuid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UUID
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/mfa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MFA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/generator/sshkey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SSHKey
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -1083,6 +1582,9 @@
       
         
       
+        
+      
+    
     
     
       
@@ -1101,9 +1603,16 @@
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Reference Docs
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1112,7 +1621,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2_4">
             <span class="md-nav__icon md-icon"></span>
-            Reference Docs
+            
+  
+    Reference Docs
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1126,9 +1639,16 @@
       <a href="../../api/spec/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     API specification
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1147,9 +1667,16 @@
       <a href="../../api/controller-options/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Controller Options
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1168,9 +1695,44 @@
       <a href="../../api/metrics/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Metrics
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/selectable-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selectable Fields
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -1213,6 +1775,11 @@
       
         
       
+        
+      
+        
+      
+    
     
     
       
@@ -1231,9 +1798,16 @@
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Guides
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1242,7 +1816,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
-            Guides
+            
+  
+    Guides
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1256,9 +1834,16 @@
       <a href="../../guides/introduction/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Introduction
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1292,6 +1877,7 @@
       
         
       
+    
     
     
       
@@ -1310,9 +1896,16 @@
           <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     External Secrets
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1321,7 +1914,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3_2">
             <span class="md-nav__icon md-icon"></span>
-            External Secrets
+            
+  
+    External Secrets
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1335,9 +1932,16 @@
       <a href="../../guides/all-keys-one-secret/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Extract structured data
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1356,9 +1960,16 @@
       <a href="../../guides/getallsecrets/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Find Secrets by Name or Metadata
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1377,9 +1988,16 @@
       <a href="../../guides/datafrom-rewrite/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Rewriting Keys
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1401,6 +2019,7 @@
       
         
       
+    
     
     
       
@@ -1419,9 +2038,16 @@
           <label class="md-nav__link" for="__nav_3_2_4" id="__nav_3_2_4_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Advanced Templating
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1430,7 +2056,11 @@
         <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_2_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3_2_4">
             <span class="md-nav__icon md-icon"></span>
-            Advanced Templating
+            
+  
+    Advanced Templating
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1444,9 +2074,16 @@
       <a href="../../guides/templating/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     v2
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1465,9 +2102,16 @@
       <a href="../../guides/templating-v1/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     v1
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1494,9 +2138,16 @@
       <a href="../../guides/common-k8s-secret-types/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Kubernetes Secret Types
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1515,9 +2166,16 @@
       <a href="../../guides/ownership-deletion-policy/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Lifecycle: ownership & deletion
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1536,9 +2194,16 @@
       <a href="../../guides/decoding-strategy/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Decoding Strategies
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1557,9 +2222,16 @@
       <a href="../../guides/controller-class/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Controller Classes
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1583,12 +2255,47 @@
   
   
     <li class="md-nav__item">
+      <a href="../../guides/targeting-custom-resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Targeting Custom Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../guides/generator/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Generators
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1607,9 +2314,16 @@
       <a href="../../guides/pushsecrets/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Push Secrets
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1641,6 +2355,7 @@
       
     
     
+    
       
       
     
@@ -1651,24 +2366,35 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_6" >
         
           
-          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Operations
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
             <span class="md-nav__icon md-icon"></span>
-            Operations
+            
+  
+    Operations
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1682,9 +2408,16 @@
       <a href="../../guides/multi-tenancy/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Multi Tenancy
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1703,9 +2436,16 @@
       <a href="../../guides/security-best-practices/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Security Best Practices
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1724,9 +2464,16 @@
       <a href="../../guides/threat-model/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Threat Model
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1745,9 +2492,16 @@
       <a href="../../guides/v1beta1/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Upgrading to v1beta1
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1766,9 +2520,16 @@
       <a href="../../guides/using-latest-image/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Using Latest Image
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1787,9 +2548,108 @@
       <a href="../../guides/disable-cluster-features/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Disable Cluster Features
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_7" id="__nav_3_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tooling
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tooling
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/using-esoctl-tool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using the esoctl tool
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -1876,6 +2736,43 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -1895,9 +2792,16 @@
           <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Provider
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -1906,7 +2810,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
-            Provider
+            
+  
+    Provider
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -1920,9 +2828,16 @@
       <a href="../aws-secrets-manager/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     AWS Secrets Manager
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -1941,9 +2856,44 @@
       <a href="../aws-parameter-store/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     AWS Parameter Store
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../aws-access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AWS Access
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -1962,9 +2912,100 @@
       <a href="../azure-key-vault/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Azure Key Vault
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../barbican/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Barbican
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../beyondtrust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BeyondTrust
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bitwarden-secrets-manager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bitwarden Secrets Manager
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -1983,9 +3024,44 @@
       <a href="../chef/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Chef
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cloudru/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cloud.ru Secret Manager
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2004,9 +3080,44 @@
       <a href="../conjur/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     CyberArk Conjur
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../device42/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Device42
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2025,9 +3136,16 @@
       <a href="../google-secrets-manager/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Google Cloud Secret Manager
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2053,9 +3171,16 @@
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
+    
+  
     HashiCorp Vault
+  
+
+    
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
@@ -2064,9 +3189,16 @@
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     HashiCorp Vault
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2087,7 +3219,9 @@
         <li class="md-nav__item">
   <a href="#hashicorp-vault" class="md-nav__link">
     <span class="md-ellipsis">
-      Hashicorp Vault
+      
+        Hashicorp Vault
+      
     </span>
   </a>
   
@@ -2097,7 +3231,9 @@
           <li class="md-nav__item">
   <a href="#example" class="md-nav__link">
     <span class="md-ellipsis">
-      Example
+      
+        Example
+      
     </span>
   </a>
   
@@ -2107,7 +3243,9 @@
           <li class="md-nav__item">
   <a href="#fetching-raw-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Fetching Raw Values
+      
+        Fetching Raw Values
+      
     </span>
   </a>
   
@@ -2116,7 +3254,9 @@
           <li class="md-nav__item">
   <a href="#nested-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Nested Values
+      
+        Nested Values
+      
     </span>
   </a>
   
@@ -2125,7 +3265,9 @@
           <li class="md-nav__item">
   <a href="#multiple-nested-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Multiple nested Values
+      
+        Multiple nested Values
+      
     </span>
   </a>
   
@@ -2134,7 +3276,9 @@
           <li class="md-nav__item">
   <a href="#getting-multiple-secrets" class="md-nav__link">
     <span class="md-ellipsis">
-      Getting multiple secrets
+      
+        Getting multiple secrets
+      
     </span>
   </a>
   
@@ -2148,7 +3292,9 @@
           <li class="md-nav__item">
   <a href="#authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Authentication
+      
+        Authentication
+      
     </span>
   </a>
   
@@ -2158,7 +3304,9 @@
           <li class="md-nav__item">
   <a href="#token-based-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Token-based authentication
+      
+        Token-based authentication
+      
     </span>
   </a>
   
@@ -2167,7 +3315,9 @@
           <li class="md-nav__item">
   <a href="#approle-authentication-example" class="md-nav__link">
     <span class="md-ellipsis">
-      AppRole authentication example
+      
+        AppRole authentication example
+      
     </span>
   </a>
   
@@ -2176,7 +3326,9 @@
           <li class="md-nav__item">
   <a href="#kubernetes-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Kubernetes authentication
+      
+        Kubernetes authentication
+      
     </span>
   </a>
   
@@ -2185,7 +3337,9 @@
           <li class="md-nav__item">
   <a href="#ldap-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      LDAP authentication
+      
+        LDAP authentication
+      
     </span>
   </a>
   
@@ -2194,7 +3348,9 @@
           <li class="md-nav__item">
   <a href="#userpass-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      UserPass authentication
+      
+        UserPass authentication
+      
     </span>
   </a>
   
@@ -2203,7 +3359,9 @@
           <li class="md-nav__item">
   <a href="#jwtoidc-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      JWT/OIDC authentication
+      
+        JWT/OIDC authentication
+      
     </span>
   </a>
   
@@ -2212,7 +3370,9 @@
           <li class="md-nav__item">
   <a href="#aws-iam-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      AWS IAM authentication
+      
+        AWS IAM authentication
+      
     </span>
   </a>
   
@@ -2221,7 +3381,9 @@
           <li class="md-nav__item">
   <a href="#tls-certificates-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      TLS certificates authentication
+      
+        TLS certificates authentication
+      
     </span>
   </a>
   
@@ -2235,7 +3397,9 @@
           <li class="md-nav__item">
   <a href="#mutual-authentication-mtls" class="md-nav__link">
     <span class="md-ellipsis">
-      Mutual authentication (mTLS)
+      
+        Mutual authentication (mTLS)
+      
     </span>
   </a>
   
@@ -2244,7 +3408,9 @@
           <li class="md-nav__item">
   <a href="#access-key-id-secret-access-key" class="md-nav__link">
     <span class="md-ellipsis">
-      Access Key ID &amp; Secret Access Key
+      
+        Access Key ID &amp; Secret Access Key
+      
     </span>
   </a>
   
@@ -2253,7 +3419,9 @@
           <li class="md-nav__item">
   <a href="#eks-service-account-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      EKS Service Account credentials
+      
+        EKS Service Account credentials
+      
     </span>
   </a>
   
@@ -2262,7 +3430,9 @@
           <li class="md-nav__item">
   <a href="#controllers-pod-identity" class="md-nav__link">
     <span class="md-ellipsis">
-      Controller's Pod Identity
+      
+        Controller's Pod Identity
+      
     </span>
   </a>
   
@@ -2271,16 +3441,37 @@
           <li class="md-nav__item">
   <a href="#pushsecret" class="md-nav__link">
     <span class="md-ellipsis">
-      PushSecret
+      
+        PushSecret
+      
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="PushSecret">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-and-set-cas-for-pushsecret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check-And-Set (CAS) for PushSecret
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
           <li class="md-nav__item">
   <a href="#vault-enterprise" class="md-nav__link">
     <span class="md-ellipsis">
-      Vault Enterprise
+      
+        Vault Enterprise
+      
     </span>
   </a>
   
@@ -2290,7 +3481,9 @@
           <li class="md-nav__item">
   <a href="#eventual-consistency-and-performance-standby-nodes" class="md-nav__link">
     <span class="md-ellipsis">
-      Eventual Consistency and Performance Standby Nodes
+      
+        Eventual Consistency and Performance Standby Nodes
+      
     </span>
   </a>
   
@@ -2299,7 +3492,9 @@
           <li class="md-nav__item">
   <a href="#vault-namespaces" class="md-nav__link">
     <span class="md-ellipsis">
-      Vault Namespaces
+      
+        Vault Namespaces
+      
     </span>
   </a>
   
@@ -2309,7 +3504,9 @@
           <li class="md-nav__item">
   <a href="#authenticating-into-a-different-namespace" class="md-nav__link">
     <span class="md-ellipsis">
-      Authenticating into a different namespace
+      
+        Authenticating into a different namespace
+      
     </span>
   </a>
   
@@ -2323,7 +3520,9 @@
           <li class="md-nav__item">
   <a href="#read-your-writes" class="md-nav__link">
     <span class="md-ellipsis">
-      Read Your Writes
+      
+        Read Your Writes
+      
     </span>
   </a>
   
@@ -2332,7 +3531,9 @@
           <li class="md-nav__item">
   <a href="#forward-inconsistent" class="md-nav__link">
     <span class="md-ellipsis">
-      Forward Inconsistent
+      
+        Forward Inconsistent
+      
     </span>
   </a>
   
@@ -2367,9 +3568,16 @@
       <a href="../kubernetes/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Kubernetes
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2388,9 +3596,16 @@
       <a href="../ibm-secrets-manager/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     IBM Secrets Manager
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2409,9 +3624,16 @@
       <a href="../akeyless/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Akeyless
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2430,9 +3652,16 @@
       <a href="../yandex-certificate-manager/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Yandex Certificate Manager
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2451,9 +3680,16 @@
       <a href="../yandex-lockbox/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Yandex Lockbox
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2472,9 +3708,16 @@
       <a href="../alibaba/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Alibaba Cloud
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2493,9 +3736,44 @@
       <a href="../gitlab-variables/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     GitLab Variables
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../github/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Github Actions Secrets
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2514,9 +3792,16 @@
       <a href="../oracle-vault/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Oracle Vault
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2535,9 +3820,44 @@
       <a href="../1password-automation/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    1Password Secrets Automation
+    
+  
+    1Password Connect Server
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1password-sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1Password SDK
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2556,9 +3876,16 @@
       <a href="../webhook/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Webhook
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2577,9 +3904,16 @@
       <a href="../fake/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Fake
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2598,9 +3932,16 @@
       <a href="../senhasegura-dsm/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     senhasegura DevOps Secrets Management (DSM)
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2619,9 +3960,16 @@
       <a href="../doppler/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Doppler
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2640,9 +3988,16 @@
       <a href="../keeper-security/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Keeper Security
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2661,9 +4016,16 @@
       <a href="../cloak/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Cloak End 2 End Encrypted Secrets
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2682,9 +4044,16 @@
       <a href="../scaleway/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Scaleway
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2703,9 +4072,72 @@
       <a href="../delinea/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Delinea
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../secretserver/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Secret Server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../passbolt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Passbolt
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2724,9 +4156,16 @@
       <a href="../pulumi/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Pulumi ESC
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2745,9 +4184,240 @@
       <a href="../onboardbase/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Onboardbase
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../provider-passworddepot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Password Depot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fortanix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortanix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infisical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infisical
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../previder/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Previder
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../openbao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenBao
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../volcengine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Volcengine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ngrok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ngrok
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../devolutions-server/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devolutions Server
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -2780,6 +4450,7 @@
       
         
       
+    
     
     
       
@@ -2798,9 +4469,16 @@
           <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Examples
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -2809,7 +4487,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
-            Examples
+            
+  
+    Examples
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -2823,9 +4505,16 @@
       <a href="../../examples/gitops-using-fluxcd/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     FluxCD
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2844,9 +4533,16 @@
       <a href="../../examples/anchore-engine-credentials/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Anchore Engine
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2865,9 +4561,16 @@
       <a href="../../examples/jenkins-kubernetes-credentials/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Jenkins
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2886,9 +4589,16 @@
       <a href="../../examples/bitwarden/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    BitWarden
+    
+  
+    Bitwarden
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -2917,24 +4627,7 @@
       
         
       
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
-        
-      
+    
     
     
       
@@ -2953,9 +4646,16 @@
           <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Community
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -2964,7 +4664,11 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
-            Community
+            
+  
+    Community
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -2987,6 +4691,13 @@
       
         
       
+        
+      
+        
+      
+        
+      
+    
     
     
       
@@ -3005,9 +4716,16 @@
           <label class="md-nav__link" for="__nav_6_1" id="__nav_6_1_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     Contributing
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -3016,7 +4734,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_1_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6_1">
             <span class="md-nav__icon md-icon"></span>
-            Contributing
+            
+  
+    Contributing
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -3030,9 +4752,16 @@
       <a href="../../contributing/devguide/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Developer guide
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -3051,9 +4780,16 @@
       <a href="../../contributing/process/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Contributing Process
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -3072,9 +4808,16 @@
       <a href="../../contributing/release/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Release Process
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -3093,9 +4836,44 @@
       <a href="../../contributing/coc/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Code of Conduct
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community meetings calendar
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -3114,9 +4892,72 @@
       <a href="../../contributing/roadmap/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Roadmap
+  
+
+    
   </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/burnout-mitigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Burnout Prevention
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/llm-policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM Policy
+  
+
+    
+  </span>
+  
   
 
       </a>
@@ -3148,6 +4989,9 @@
       
         
       
+        
+      
+    
     
     
       
@@ -3166,9 +5010,16 @@
           <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
+    
+  
     External Resources
+  
+
+    
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
@@ -3177,7 +5028,11 @@
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6_2">
             <span class="md-nav__icon md-icon"></span>
-            External Resources
+            
+  
+    External Resources
+  
+
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
@@ -3191,9 +5046,16 @@
       <a href="../../eso-talks/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Talks
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -3212,9 +5074,16 @@
       <a href="../../eso-demos/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Demos
+  
+
+    
   </span>
+  
   
 
       </a>
@@ -3233,84 +5102,16 @@
       <a href="../../eso-blogs/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
+    
+  
     Blogs
+  
+
+    
   </span>
   
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    AWS
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_3">
-            <span class="md-nav__icon md-icon"></span>
-            AWS
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-aws-secrets-manager.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Secrets Manager
-  </span>
   
 
       </a>
@@ -3326,492 +5127,19 @@
   
   
     <li class="md-nav__item">
-      <a href="../../provider-aws-parameter-store.md" class="md-nav__link">
+      <a href="../../eso-tools/" class="md-nav__link">
         
+  
   
   <span class="md-ellipsis">
-    Parameter Store
+    
+  
+    Tools
+  
+
+    
   </span>
   
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Azure
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
-            <span class="md-nav__icon md-icon"></span>
-            Azure
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-azure-key-vault.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Key Vault
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_5" id="__nav_6_5_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Google
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
-            <span class="md-nav__icon md-icon"></span>
-            Google
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-google-secrets-manager.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Secrets Manager
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_6" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    IBM
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_6">
-            <span class="md-nav__icon md-icon"></span>
-            IBM
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-ibm-secrets-manager.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Secrets Manager
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-hashicorp-vault.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    HashiCorp Vault
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_8" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_8" id="__nav_6_8_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Yandex
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_8">
-            <span class="md-nav__icon md-icon"></span>
-            Yandex
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-yandex-lockbox.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Lockbox
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-passworddepot/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Password Depot
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_10" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_10" id="__nav_6_10_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Gitlab
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_10">
-            <span class="md-nav__icon md-icon"></span>
-            Gitlab
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-gitlab-project-variables.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Gitlab Project Variables
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_11" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_11" id="__nav_6_11_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Oracle
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_11">
-            <span class="md-nav__icon md-icon"></span>
-            Oracle
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../provider-oracle-vault.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Oracle Vault
-  </span>
   
 
       </a>
@@ -3831,216 +5159,6 @@
           </ul>
         </nav>
       
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
-        
-          
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    References
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
-            <span class="md-nav__icon md-icon"></span>
-            References
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../spec/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    API specification
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-      
-        
-      
-        
-      
-        
-      
-    
-    
-      
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
-        
-          
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Contributing
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
-            <span class="md-nav__icon md-icon"></span>
-            Contributing
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../contributing-devguide.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Developer guide
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../contributing-process.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Contributing Process
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../contributing-coc.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Code of Conduct
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../deprecation-policy.md" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Deprecation Policy
-  </span>
-  
-
-      </a>
     </li>
   
 
@@ -4072,7 +5190,9 @@
         <li class="md-nav__item">
   <a href="#hashicorp-vault" class="md-nav__link">
     <span class="md-ellipsis">
-      Hashicorp Vault
+      
+        Hashicorp Vault
+      
     </span>
   </a>
   
@@ -4082,7 +5202,9 @@
           <li class="md-nav__item">
   <a href="#example" class="md-nav__link">
     <span class="md-ellipsis">
-      Example
+      
+        Example
+      
     </span>
   </a>
   
@@ -4092,7 +5214,9 @@
           <li class="md-nav__item">
   <a href="#fetching-raw-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Fetching Raw Values
+      
+        Fetching Raw Values
+      
     </span>
   </a>
   
@@ -4101,7 +5225,9 @@
           <li class="md-nav__item">
   <a href="#nested-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Nested Values
+      
+        Nested Values
+      
     </span>
   </a>
   
@@ -4110,7 +5236,9 @@
           <li class="md-nav__item">
   <a href="#multiple-nested-values" class="md-nav__link">
     <span class="md-ellipsis">
-      Multiple nested Values
+      
+        Multiple nested Values
+      
     </span>
   </a>
   
@@ -4119,7 +5247,9 @@
           <li class="md-nav__item">
   <a href="#getting-multiple-secrets" class="md-nav__link">
     <span class="md-ellipsis">
-      Getting multiple secrets
+      
+        Getting multiple secrets
+      
     </span>
   </a>
   
@@ -4133,7 +5263,9 @@
           <li class="md-nav__item">
   <a href="#authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Authentication
+      
+        Authentication
+      
     </span>
   </a>
   
@@ -4143,7 +5275,9 @@
           <li class="md-nav__item">
   <a href="#token-based-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Token-based authentication
+      
+        Token-based authentication
+      
     </span>
   </a>
   
@@ -4152,7 +5286,9 @@
           <li class="md-nav__item">
   <a href="#approle-authentication-example" class="md-nav__link">
     <span class="md-ellipsis">
-      AppRole authentication example
+      
+        AppRole authentication example
+      
     </span>
   </a>
   
@@ -4161,7 +5297,9 @@
           <li class="md-nav__item">
   <a href="#kubernetes-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      Kubernetes authentication
+      
+        Kubernetes authentication
+      
     </span>
   </a>
   
@@ -4170,7 +5308,9 @@
           <li class="md-nav__item">
   <a href="#ldap-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      LDAP authentication
+      
+        LDAP authentication
+      
     </span>
   </a>
   
@@ -4179,7 +5319,9 @@
           <li class="md-nav__item">
   <a href="#userpass-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      UserPass authentication
+      
+        UserPass authentication
+      
     </span>
   </a>
   
@@ -4188,7 +5330,9 @@
           <li class="md-nav__item">
   <a href="#jwtoidc-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      JWT/OIDC authentication
+      
+        JWT/OIDC authentication
+      
     </span>
   </a>
   
@@ -4197,7 +5341,9 @@
           <li class="md-nav__item">
   <a href="#aws-iam-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      AWS IAM authentication
+      
+        AWS IAM authentication
+      
     </span>
   </a>
   
@@ -4206,7 +5352,9 @@
           <li class="md-nav__item">
   <a href="#tls-certificates-authentication" class="md-nav__link">
     <span class="md-ellipsis">
-      TLS certificates authentication
+      
+        TLS certificates authentication
+      
     </span>
   </a>
   
@@ -4220,7 +5368,9 @@
           <li class="md-nav__item">
   <a href="#mutual-authentication-mtls" class="md-nav__link">
     <span class="md-ellipsis">
-      Mutual authentication (mTLS)
+      
+        Mutual authentication (mTLS)
+      
     </span>
   </a>
   
@@ -4229,7 +5379,9 @@
           <li class="md-nav__item">
   <a href="#access-key-id-secret-access-key" class="md-nav__link">
     <span class="md-ellipsis">
-      Access Key ID &amp; Secret Access Key
+      
+        Access Key ID &amp; Secret Access Key
+      
     </span>
   </a>
   
@@ -4238,7 +5390,9 @@
           <li class="md-nav__item">
   <a href="#eks-service-account-credentials" class="md-nav__link">
     <span class="md-ellipsis">
-      EKS Service Account credentials
+      
+        EKS Service Account credentials
+      
     </span>
   </a>
   
@@ -4247,7 +5401,9 @@
           <li class="md-nav__item">
   <a href="#controllers-pod-identity" class="md-nav__link">
     <span class="md-ellipsis">
-      Controller's Pod Identity
+      
+        Controller's Pod Identity
+      
     </span>
   </a>
   
@@ -4256,16 +5412,37 @@
           <li class="md-nav__item">
   <a href="#pushsecret" class="md-nav__link">
     <span class="md-ellipsis">
-      PushSecret
+      
+        PushSecret
+      
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="PushSecret">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-and-set-cas-for-pushsecret" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check-And-Set (CAS) for PushSecret
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
           <li class="md-nav__item">
   <a href="#vault-enterprise" class="md-nav__link">
     <span class="md-ellipsis">
-      Vault Enterprise
+      
+        Vault Enterprise
+      
     </span>
   </a>
   
@@ -4275,7 +5452,9 @@
           <li class="md-nav__item">
   <a href="#eventual-consistency-and-performance-standby-nodes" class="md-nav__link">
     <span class="md-ellipsis">
-      Eventual Consistency and Performance Standby Nodes
+      
+        Eventual Consistency and Performance Standby Nodes
+      
     </span>
   </a>
   
@@ -4284,7 +5463,9 @@
           <li class="md-nav__item">
   <a href="#vault-namespaces" class="md-nav__link">
     <span class="md-ellipsis">
-      Vault Namespaces
+      
+        Vault Namespaces
+      
     </span>
   </a>
   
@@ -4294,7 +5475,9 @@
           <li class="md-nav__item">
   <a href="#authenticating-into-a-different-namespace" class="md-nav__link">
     <span class="md-ellipsis">
-      Authenticating into a different namespace
+      
+        Authenticating into a different namespace
+      
     </span>
   </a>
   
@@ -4308,7 +5491,9 @@
           <li class="md-nav__item">
   <a href="#read-your-writes" class="md-nav__link">
     <span class="md-ellipsis">
-      Read Your Writes
+      
+        Read Your Writes
+      
     </span>
   </a>
   
@@ -4317,7 +5502,9 @@
           <li class="md-nav__item">
   <a href="#forward-inconsistent" class="md-nav__link">
     <span class="md-ellipsis">
-      Forward Inconsistent
+      
+        Forward Inconsistent
+      
     </span>
   </a>
   
@@ -4343,9 +5530,11 @@
           
           
             <div class="md-content" data-md-component="content">
+              
               <article class="md-content__inner md-typeset">
                 
                   
+
 
   
   
@@ -4361,7 +5550,7 @@ one supported by this provider. For other secrets engines, please refer to the
 <a href="../../api/generator/vault/">Vault Generator</a>.</p>
 <h3 id="example">Example</h3>
 <p>First, create a SecretStore with a vault backend. For the sake of simplicity we'll use a static token <code>root</code>:</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4396,7 +5585,7 @@ one supported by this provider. For other secrets engines, please refer to the
 </code></pre></div>
 <p>If you are using version: 1, just remember to update your SecretStore manifest appropriately</p>
 <p>Now create a ExternalSecret that uses the above SecretStore:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4427,17 +5616,18 @@ one supported by this provider. For other secrets engines, please refer to the
 <span class="w">      </span><span class="nt">property</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dev</span>
 
 <span class="nn">---</span>
-<span class="c1"># will create a secret with:</span>
-<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Secret</span>
-<span class="nt">metadata</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">example-sync</span>
-<span class="nt">data</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">foobar</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">czNjcjN0</span>
+<span class="c1"># That will automatically create a Kubernetes Secret with:</span>
+<span class="c1"># apiVersion: v1</span>
+<span class="c1"># kind: Secret</span>
+<span class="c1"># metadata:</span>
+<span class="c1">#  name: example-sync</span>
+<span class="c1"># data:</span>
+<span class="c1">#  foobar: czNjcjN0</span>
 </code></pre></div>
 <p>Keep in mind that fetching the labels with <code>metadataPolicy: Fetch</code> only works with KV sercrets engine version v2.</p>
 <h4 id="fetching-raw-values">Fetching Raw Values</h4>
 <p>You can fetch all key/value pairs for a given path If you leave the <code>remoteRef.property</code> empty. This returns the json-encoded secret value for that path.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4460,7 +5650,7 @@ one supported by this provider. For other secrets engines, please refer to the
 <span class="p">}</span>
 </code></pre></div></p>
 <p>You can set the <code>remoteRef.property</code> to point to the nested key using a <a href="https://github.com/tidwall/gjson">gjson</a> expression.
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4489,7 +5679,7 @@ one supported by this provider. For other secrets engines, please refer to the
 <span class="p">}</span>
 </code></pre></div></p>
 <p>You can set the <code>remoteRef.property</code> to point to the nested key using a <a href="https://github.com/tidwall/gjson">gjson</a> expression.
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4528,7 +5718,7 @@ baz=bang
 <span class="p">}</span>
 </code></pre></div></p>
 <p>It is possible to find this secret by all the following possibilities:
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4548,7 +5738,7 @@ will generate a secret with:
 <span class="p">}</span>
 </code></pre></div></p>
 <p>Currently, <code>Find</code> operations are recursive throughout a given vault folder, starting on <code>provider.Path</code> definition. It is recommended to narrow down the scope of search by setting a <code>find.path</code> variable. This is also useful to automatically reduce the resulting secret key names:
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ExternalSecret</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-example</span>
@@ -4583,7 +5773,7 @@ trade-offs. Depending on the authentication method you need to adapt your enviro
 <p>If you're using Vault namespaces, you can authenticate into one namespace and use the vault token against a different namespace, if desired.</p>
 <h4 id="token-based-authentication">Token-based authentication</h4>
 <p>A static token is stored in a <code>Kind=Secret</code> and is used to authenticate with vault.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4604,8 +5794,8 @@ trade-offs. Depending on the authentication method you need to adapt your enviro
 <strong>NOTE:</strong> In case of a <code>ClusterSecretStore</code>, Be sure to provide <code>namespace</code> in <code>tokenSecretRef</code> with the namespace where the secret resides.</p>
 <h4 id="approle-authentication-example">AppRole authentication example</h4>
 <p><a href="https://www.vaultproject.io/docs/auth/approle">AppRole authentication</a> reads the secret id from a
-<code>Kind=Secret</code> and uses the specified <code>roleId</code> to aquire a temporary token to fetch secrets.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<code>Kind=Secret</code> and uses the specified <code>roleId</code> to acquire a temporary token to fetch secrets.</p>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4641,7 +5831,7 @@ options of obtaining credentials for vault:</p>
     external-secrets operator</li>
 </ol>
 <p>Vault validates the service account token by using the TokenReview API. ⚠️ You have to bind the <code>system:auth-delegator</code> ClusterRole to the service account that is used for authentication. Please follow the <a href="https://developer.hashicorp.com/vault/docs/auth/kubernetes#configuring-kubernetes">Vault documentation</a>.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4672,12 +5862,24 @@ options of obtaining credentials for vault:</p>
 <span class="w">            </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;vault&quot;</span>
 </code></pre></div>
 <strong>NOTE:</strong> In case of a <code>ClusterSecretStore</code>, Be sure to provide <code>namespace</code> in <code>serviceAccountRef</code> or in <code>secretRef</code>, if used.</p>
+<p><strong>NOTE:</strong> Starting with Vault 1.20, roles without an audience will trigger warnings during authentication.
+In Vault 1.21 and later, roles must include an audience or authentication will fail.</p>
+<p>Update your role definitions to include an audience, for example:
+<div class="highlight"><pre><span></span><code><span class="nt">auth</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">kubernetes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">mountPath</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">kubernetes/my-cluster</span>
+<span class="w">    </span><span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">my-role</span>
+<span class="w">    </span><span class="nt">serviceAccountRef</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">my-service-account</span>
+<span class="w">      </span><span class="nt">audiences</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault</span><span class="w"> </span><span class="c1"># Required for Vault 1.21+</span>
+</code></pre></div></p>
 <h4 id="ldap-authentication">LDAP authentication</h4>
 <p><a href="https://www.vaultproject.io/docs/auth/ldap">LDAP authentication</a> uses
 username/password pair to get an access token. Username is stored directly in
 a <code>Kind=SecretStore</code> or <code>Kind=ClusterSecretStore</code> resource, password is stored
 in a <code>Kind=Secret</code> referenced by the <code>secretRef</code>.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4706,7 +5908,7 @@ in a <code>Kind=Secret</code> referenced by the <code>secretRef</code>.</p>
 username/password pair to get an access token. Username is stored directly in
 a <code>Kind=SecretStore</code> or <code>Kind=ClusterSecretStore</code> resource, password is stored
 in a <code>Kind=Secret</code> referenced by the <code>secretRef</code>.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4734,7 +5936,7 @@ in a <code>Kind=Secret</code> referenced by the <code>secretRef</code>.</p>
 <a href="https://jwt.io/">JWT</a> token stored in a <code>Kind=Secret</code> and referenced by the
 <code>secretRef</code> or a temporary Kubernetes service account token retrieved via the <code>TokenRequest</code> API. Optionally a <code>role</code> field can be defined in a <code>Kind=SecretStore</code>
 or <code>Kind=ClusterSecretStore</code> resource.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4777,8 +5979,8 @@ set of AWS Programmatic access credentials stored in a <code>Kind=Secret</code> 
 <h4 id="tls-certificates-authentication">TLS certificates authentication</h4>
 <p><a href="https://developer.hashicorp.com/vault/docs/auth/cert">TLS certificates auth method</a>  allows authentication using SSL/TLS client certificates which are either signed by a CA or self-signed. SSL/TLS client certificates are defined as having an ExtKeyUsage extension with the usage set to either ClientAuth or Any.</p>
 <h3 id="mutual-authentication-mtls">Mutual authentication (mTLS)</h3>
-<p>Under specific compliance requirements, the Vault server can be set up to enforce mutual authentication from clients across all APIs by configuring the server with <code>tls_require_and_verify_client_cert = true</code>. This configuration differs fundamentally from the <a href="#TLS-certificates-authentication">TLS certificates auth method</a>. While the TLS certificates auth method allows the issuance of a Vault token through the <code>/v1/auth/cert/login</code> API, the mTLS configuration solely focuses on TLS transport layer authentication and lacks any authorization-related capabilities. It's important to note that the Vault token must still be included in the request, following any of the supported authentication methods mentioned earlier.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p>Under specific compliance requirements, the Vault server can be set up to enforce mutual authentication from clients across all APIs by configuring the server with <code>tls_require_and_verify_client_cert = true</code>. This configuration differs fundamentally from the <a href="#tls-certificates-authentication">TLS certificates auth method</a>. While the TLS certificates auth method allows the issuance of a Vault token through the <code>/v1/auth/cert/login</code> API, the mTLS configuration solely focuses on TLS transport layer authentication and lacks any authorization-related capabilities. It's important to note that the Vault token must still be included in the request, following any of the supported authentication methods mentioned earlier.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4806,7 +6008,7 @@ set of AWS Programmatic access credentials stored in a <code>Kind=Secret</code> 
 </code></pre></div>
 <h3 id="access-key-id-secret-access-key">Access Key ID &amp; Secret Access Key</h3>
 <p>You can store Access Key ID &amp; Secret Access Key in a <code>Kind=Secret</code> and reference it from a SecretStore.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend-aws-iam</span>
@@ -4854,7 +6056,7 @@ You must have <a href="https://kubernetes.io/docs/tasks/configure-pod-container/
 <span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
 </code></pre></div>
 <p>Reference the service account from above in the Secret Store:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend-aws-iam</span>
@@ -4880,9 +6082,14 @@ You must have <a href="https://kubernetes.io/docs/tasks/configure-pod-container/
 <span class="w">              </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">my-serviceaccount</span><span class="w"> </span><span class="c1">#Provide service account with IRSA enabled</span>
 </code></pre></div>
 <h3 id="controllers-pod-identity">Controller's Pod Identity</h3>
-<p>This is basicially a zero-configuration authentication approach that inherits the credentials from the controller's pod identity</p>
-<p>This approach assumes that appropriate IRSA setup is done controller's pod (i.e. IRSA enabled IAM role is created appropriately and controller's service account is annotated appropriately with the annotation "eks.amazonaws.com/role-arn" to enable IRSA)</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p>This is basically a zero-configuration authentication approach that inherits the credentials from the controller's pod identity.</p>
+<p>This approach supports both <a href="https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html">IRSA (IAM Roles for Service Accounts)</a> and <a href="https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html">AWS Pod Identity</a>:</p>
+<ul>
+<li><strong>IRSA</strong>: Requires appropriate IRSA setup on the controller's pod (i.e. IRSA enabled IAM role is created and controller's service account is annotated with "eks.amazonaws.com/role-arn")</li>
+<li><strong>Pod Identity</strong>: Requires <a href="https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html">EKS Pod Identity</a> setup with the controller's service account associated with an IAM role</li>
+</ul>
+<p>The provider automatically detects which authentication method is available and uses the appropriate one.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend-aws-iam</span>
@@ -4905,7 +6112,7 @@ You must have <a href="https://kubernetes.io/docs/tasks/configure-pod-container/
 <span class="w">          </span><span class="nt">vaultAwsIamServerID</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">example-vaultAwsIamServerID</span>
 </code></pre></div>
 <p><strong>NOTE:</strong> In case of a <code>ClusterSecretStore</code>, Be sure to provide <code>namespace</code> for <code>serviceAccountRef</code> with the namespace where the service account resides.</p>
-<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<p><div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -4964,7 +6171,7 @@ To use PushSecret, you need to give <code>create</code>, <code>read</code> and <
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pushsecret-example</span>
 <span class="w">  </span><span class="nt">namespace</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
 <span class="nt">spec</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">refreshInterval</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">10s</span>
+<span class="w">  </span><span class="nt">refreshInterval</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1h0m0s</span>
 <span class="w">  </span><span class="nt">secretStoreRefs</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-secretstore</span>
 <span class="w">      </span><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
@@ -4983,6 +6190,34 @@ To use PushSecret, you need to give <code>create</code>, <code>read</code> and <
 <span class="w">          </span><span class="nt">property</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">foo</span>
 </code></pre></div>
 <p>Note that in this example, we are generating two secrets in the target vault with the same structure but using different input formats.</p>
+<h4 id="check-and-set-cas-for-pushsecret">Check-And-Set (CAS) for PushSecret</h4>
+<p>Vault KV v2 supports Check-And-Set operations to prevent unintentional overwrites when multiple clients modify the same secret. When CAS is enabled in your Vault configuration, External Secrets Operator can be configured to include the required version parameter in write operations.</p>
+<p>To enable CAS support, add the <code>checkAndSet</code> configuration to your Vault provider:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
+<span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
+<span class="nt">metadata</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
+<span class="nt">spec</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">provider</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">vault</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">server</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;http://my.vault.server:8200&quot;</span>
+<span class="w">      </span><span class="nt">path</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;secret&quot;</span>
+<span class="w">      </span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;v2&quot;</span><span class="w">  </span><span class="c1"># CAS only works with KV v2</span>
+<span class="w">      </span><span class="nt">checkAndSet</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">required</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">  </span><span class="c1"># Enable CAS for all write operations</span>
+<span class="w">      </span><span class="nt">auth</span><span class="p">:</span>
+<span class="w">        </span><span class="c1"># ... authentication config</span>
+</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">CAS Requirements</p>
+<ul>
+<li>CAS is only supported with Vault KV v2 stores</li>
+<li>When <code>checkAndSet.required</code> is true, all PushSecret operations will include version information</li>
+<li>For new secrets, External Secrets Operator uses CAS version 0</li>
+<li>For existing secrets, it automatically retrieves the current version before updating</li>
+<li>CAS helps prevent conflicts when multiple External Secrets instances manage the same secrets</li>
+</ul>
+</div>
 <h3 id="vault-enterprise">Vault Enterprise</h3>
 <h4 id="eventual-consistency-and-performance-standby-nodes">Eventual Consistency and Performance Standby Nodes</h4>
 <p>When using Vault Enterprise with <a href="https://www.vaultproject.io/docs/enterprise/consistency#performance-standby-nodes">performance standby nodes</a>,
@@ -4994,7 +6229,7 @@ state.</p>
 and pick the best fit for your environment and Vault configuration.</p>
 <h4 id="vault-namespaces">Vault Namespaces</h4>
 <p><a href="https://www.vaultproject.io/docs/enterprise/namespaces">Vault namespaces</a> are an enterprise feature that support multi-tenancy. You can specify a vault namespace using the <code>namespace</code> property when you define a SecretStore:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -5011,7 +6246,7 @@ and pick the best fit for your environment and Vault configuration.</p>
 </code></pre></div>
 <h5 id="authenticating-into-a-different-namespace">Authenticating into a different namespace</h5>
 <p>In some situations your authentication backend may be in one namespace, and your secrets in another. You can authenticate into one namespace, and use that token against another, by setting <code>provider.vault.namespace</code> and <code>provider.vault.auth.namespace</code> to different values. If <code>provider.vault.auth.namespace</code> is unset but <code>provider.vault.namespace</code> is, it will default to the <code>provider.vault.namespace</code> value.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1beta1</span>
+<div class="highlight"><pre><span></span><code><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">external-secrets.io/v1</span>
 <span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SecretStore</span>
 <span class="nt">metadata</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vault-backend</span>
@@ -5069,6 +6304,8 @@ be explicitly enabled in the server's <a href="https://www.vaultproject.io/docs/
         
       </main>
       
+<img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=6658a9eb-067d-49f1-94f2-b8b00f21451e"  alt=""/>
+  
         <footer class="md-footer">
   
   <div class="md-footer-meta md-typeset">
@@ -5076,8 +6313,8 @@ be explicitly enabled in the server's <a href="https://www.vaultproject.io/docs/
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      &copy; 2024 The external-secrets Authors.<br/>
-&copy; 2024 The Linux Foundation. All rights reserved.<br/><br/>
+      &copy; 2025 The external-secrets Authors.<br/>
+&copy; 2025 The Linux Foundation. All rights reserved.<br/><br/>
 The Linux Foundation has registered trademarks and uses trademarks.<br/>
 For a list of trademarks of The Linux Foundation, please see our <a href="https://www.linuxfoundation.org/trademark-usage/">Trademark Usage page</a>.
 
@@ -5095,16 +6332,20 @@ For a list of trademarks of The Linux Foundation, please see our <a href="https:
   </div>
 </footer>
       
+
     </div>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.expand"], "search": "../../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.expand"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.1e8ae164.min.js"></script>
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>
