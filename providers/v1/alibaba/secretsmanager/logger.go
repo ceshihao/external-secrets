@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-package alibaba
+package secretsmanager
 
 import (
 	"github.com/go-logr/logr"
@@ -42,7 +42,7 @@ func (l logLevel) Level() int {
 
 func newLogger() *logger {
 	return &logger{
-		Logger: ctrl.Log.WithName("provider").WithName("alibaba").WithName("kms"),
+		Logger: ctrl.Log.WithName("provider").WithName("alibaba").WithName("secretsmanager"),
 	}
 }
 

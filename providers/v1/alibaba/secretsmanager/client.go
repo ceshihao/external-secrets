@@ -14,8 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-// Package alibaba provides an implementation to interact with the Alibaba Cloud KMS and Secrets Manager.
-package alibaba
+package secretsmanager
 
 import (
 	"context"
@@ -41,31 +40,22 @@ const (
 	kmsAPIVersion = "2016-01-20"
 )
 
-// SecretsManagerClient defines the interface for interacting with the Alibaba Cloud Secrets Manager service.
-type SecretsManagerClient interface {
-	GetSecretValue(
-		ctx context.Context,
-		request *kms.GetSecretValueRequest,
-	) (*kms.GetSecretValueResponseBody, error)
-	Endpoint() string
-}
-
-type secretsManagerClient struct {
+type kmsClient struct {
 	config   *openapi.Config
 	options  *util.RuntimeOptions
 	endpoint string
 	client   *http.Client
 }
 
-var _ SecretsManagerClient = (*secretsManagerClient)(nil)
+var _ SMInterface = (*kmsClient)(nil)
 
-func newClient(config *openapi.Config, options *util.RuntimeOptions) (*secretsManagerClient, error) {
-	kmsClient, err := kms.NewClient(config)
+func newKMSClient(config *openapi.Config, options *util.RuntimeOptions) (*kmsClient, error) {
+	kmsSDKClient, err := kms.NewClient(config)
 	if err != nil {
 		return nil, fmt.Errorf("failed to create Alibaba KMS client: %w", err)
 	}
 
-	endpoint, err := kmsClient.GetEndpoint(tea.String("kms"), kmsClient.RegionId, kmsClient.EndpointRule, kmsClient.Network, kmsClient.Suffix, kmsClient.EndpointMap, kmsClient.Endpoint)
+	endpoint, err := kmsSDKClient.GetEndpoint(tea.String("kms"), kmsSDKClient.RegionId, kmsSDKClient.EndpointRule, kmsSDKClient.Network, kmsSDKClient.Suffix, kmsSDKClient.EndpointMap, kmsSDKClient.Endpoint)
 	if err != nil {
 		return nil, fmt.Errorf("failed to get KMS endpoint: %w", err)
 	}
@@ -93,7 +83,7 @@ func newClient(config *openapi.Config, options *util.RuntimeOptions) (*secretsMa
 		}
 	}
 
-	return &secretsManagerClient{
+	return &kmsClient{
 		config:   config,
 		options:  options,
 		endpoint: esutils.Deref(endpoint),
@@ -101,11 +91,11 @@ func newClient(config *openapi.Config, options *util.RuntimeOptions) (*secretsMa
 	}, nil
 }
 
-func (s *secretsManagerClient) Endpoint() string {
+func (s *kmsClient) Endpoint() string {
 	return s.endpoint
 }
 
-func (s *secretsManagerClient) GetSecretValue(
+func (s *kmsClient) GetSecretValue(
 	ctx context.Context,
 	request *kms.GetSecretValueRequest,
 ) (*kms.GetSecretValueResponseBody, error) {
@@ -122,7 +112,7 @@ func (s *secretsManagerClient) GetSecretValue(
 	return &body, nil
 }
 
-func (s *secretsManagerClient) doAPICall(ctx context.Context,
+func (s *kmsClient) doAPICall(ctx context.Context,
 	action string,
 	request any) (any, error) {
 	creds, err := s.config.Credential.GetCredential()
@@ -155,7 +145,7 @@ func (s *secretsManagerClient) doAPICall(ctx context.Context,
 	return s.parseResponse(resp)
 }
 
-func (s *secretsManagerClient) parseResponse(resp *http.Response) (map[string]any, error) {
+func (s *kmsClient) parseResponse(resp *http.Response) (map[string]any, error) {
 	statusCode := esutils.Ptr(resp.StatusCode)
 	if esutils.Deref(util.Is4xx(statusCode)) || esutils.Deref(util.Is5xx(statusCode)) {
 		return nil, s.parseErrorResponse(resp)
@@ -174,7 +164,7 @@ func (s *secretsManagerClient) parseResponse(resp *http.Response) (map[string]an
 	return res, nil
 }
 
-func (s *secretsManagerClient) parseErrorResponse(resp *http.Response) error {
+func (s *kmsClient) parseErrorResponse(resp *http.Response) error {
 	res, err := util.ReadAsJSON(resp.Body)
 	if err != nil {
 		return err

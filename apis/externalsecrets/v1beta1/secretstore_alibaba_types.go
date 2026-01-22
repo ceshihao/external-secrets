@@ -44,9 +44,27 @@ type AlibabaRRSAAuth struct {
 	SessionName       string `json:"sessionName"`
 }
 
-// AlibabaProvider configures a store to sync secrets using the Alibaba Secret Manager provider.
+// AlibabaServiceType is an enum that defines the service/API that is used to fetch the secrets.
+// +kubebuilder:validation:Enum=SecretsManager;ParameterStore
+type AlibabaServiceType string
+
+const (
+	// AlibabaServiceSecretsManager is the MSC MSS SecretManager service.
+	// see: https://www.alibabacloud.com/help/en/kms/developer-reference/api-kms-2016-01-20-getsecretvalue
+	AlibabaServiceSecretsManager AlibabaServiceType = "SecretsManager"
+	// AlibabaServiceParameterStore is the OOS ParameterStore service.
+	// see: https://www.alibabacloud.com/help/en/oos/developer-reference/api-oos-2019-06-01-getsecretparameter
+	AlibabaServiceParameterStore AlibabaServiceType = "ParameterStore"
+)
+
+// AlibabaProvider configures a store to sync secrets using the Alibaba Cloud provider.
 type AlibabaProvider struct {
 	Auth AlibabaAuth `json:"auth"`
 	// Alibaba Region to be used for the provider
 	RegionID string `json:"regionID"`
+	// Service defines which service should be used to fetch the secrets.
+	// Defaults to MSC MSS SecretsManager if not specified.
+	// +kubebuilder:default=SecretsManager
+	// +optional
+	Service AlibabaServiceType `json:"service,omitempty"`
 }
